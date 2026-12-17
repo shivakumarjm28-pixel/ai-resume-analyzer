@@ -1,0 +1,35 @@
+skill,category,aliases,learn
+Python,Programming,,Syntax functions and OOP
+Java,Programming,,Core Java and OOP
+C++,Programming,,STL and OOP
+JavaScript,Programming,js,DOM and async basics
+SQL,Databases,mysql|postgresql|sqlite,Joins and aggregations
+MongoDB,Databases,,Documents and queries
+Excel,Tools,ms excel,Pivot tables and lookups
+Power BI,Tools,powerbi,Build a dashboard
+Tableau,Tools,,Build visual stories
+Git,Tools,github,Commits and branches
+Linux,Tools,,Command line basics
+Pandas,Data,,Data cleaning and grouping
+NumPy,Data,,Arrays and vectorization
+Statistics,Data,,Probability and hypothesis testing
+Machine Learning,ML,ml,Regression and classification
+scikit-learn,ML,sklearn|scikit learn,Pipelines and evaluation
+Deep Learning,ML,,Neural networks with PyTorch
+TensorFlow,ML,,Train a Keras model
+PyTorch,ML,,Tensors and training loops
+NLP,ML,natural language processing,Tokenization and text classification
+Transformers,ML,transformer,Attention and fine tuning
+Hugging Face,ML,huggingface,Pipelines and model hub
+LLM,ML,llms|large language model,Prompting and LLM APIs
+RAG,ML,retrieval augmented generation,Embeddings and vector search
+OpenCV,Vision,,Image processing
+CNN,Vision,convolutional neural network,Image classification
+YOLO,Vision,,Object detection
+APIs,Backend,api|rest api,REST concepts
+FastAPI,Backend,,Serve a model endpoint
+Flask,Backend,,Build a small web app
+Django,Backend,,Models and views
+Docker,Cloud,,Images and containers
+AWS,Cloud,amazon web services,Deploy a small app
+MLflow,Cloud,,Experiment tracking

@@ -1,0 +1,7 @@
+role,description,skills
+Data Analyst,analyze data build reports and dashboards,Python|SQL|Excel|Pandas|Power BI|Statistics
+Machine Learning Engineer,train evaluate and deploy machine learning models,Python|Machine Learning|scikit-learn|FastAPI|Docker|MLflow
+AI Engineer,build generative ai applications with language models,Python|Deep Learning|LLM|RAG|APIs
+NLP Engineer,process text and build language models,Python|NLP|Transformers|Hugging Face|PyTorch
+Computer Vision Engineer,build image and video recognition systems,Python|OpenCV|CNN|YOLO|Deep Learning
+Python Developer,develop backend web services and applications,Python|SQL|Git|APIs|Flask|Django
